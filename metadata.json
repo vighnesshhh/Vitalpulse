@@ -1,0 +1,7 @@
+{
+  "name": "VitalPulse - Health Risk Predictor",
+  "description": "An advanced healthcare dashboard for heart disease and stroke risk prediction using AI analysis and medical report parsing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
